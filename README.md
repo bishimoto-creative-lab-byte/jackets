@@ -26,7 +26,7 @@ SUZURIの「ジャケ写シリーズ」に登録した曲の画像を、元の�
 | 28 | 宇宙のカケラ | uchuu-no-kakera.png | [21430743](https://suzuri.jp/bishimoto-creative-lab/21430743/t-shirt/s/white) |
 | 29 | Feu de joie 〜 Nuit de feu〜 | feu-de-joie-nuit-de-feu.png | [21530011](https://suzuri.jp/bishimoto-creative-lab/21530011/t-shirt/s/white) |
 | 31 | 龍雲 | ryuun.png | [21530012](https://suzuri.jp/bishimoto-creative-lab/21530012/t-shirt/s/white) |
-| 34 | 厄介者 | yakkaimono.png |  |
+| 34 | 厄介者 | yakkaimono.png | [21725203](https://suzuri.jp/bishimoto-creative-lab/21725203/t-shirt/s/white) |
 | 35 | 後悔 | koukai.png |  |
 
 No. はホームページの作品一覧の番号です。
