@@ -28,5 +28,6 @@ SUZURIの「ジャケ写シリーズ」に登録した曲の画像を、元の�
 | 31 | 龍雲 | ryuun.png | [21530012](https://suzuri.jp/bishimoto-creative-lab/21530012/t-shirt/s/white) |
 | 34 | 厄介者 | yakkaimono.png | [21725203](https://suzuri.jp/bishimoto-creative-lab/21725203/t-shirt/s/white) |
 | 35 | 後悔 | koukai.png | [21725204](https://suzuri.jp/bishimoto-creative-lab/21725204/t-shirt/s/white) |
+| 44 | プラネタリウムの窓辺 | planetarium-no-madobe.png |  |
 
 No. はホームページの作品一覧の番号です。
