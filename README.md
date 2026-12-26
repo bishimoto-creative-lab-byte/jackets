@@ -31,7 +31,7 @@ SUZURIの「ジャケ写シリーズ」に登録した曲の画像を、元の�
 | 44 | プラネタリウムの窓辺 | planetarium-no-madobe.png | [21780467](https://suzuri.jp/bishimoto-creative-lab/21780467/t-shirt/s/white) |
 | 46 | Lost in Translation 〜ズレゆく対話〜 | lost-in-translation.png | [21837717](https://suzuri.jp/bishimoto-creative-lab/21837717/t-shirt/s/white) |
 | 47 | Piece Parade | piece-parade.png | [21914982](https://suzuri.jp/bishimoto-creative-lab/21914982/t-shirt/s/white) |
-| 48 | Allacciando le stringhe | allacciando-le-stringhe.png |  |
+| 48 | Allacciando le stringhe | allacciando-le-stringhe.png | [21914989](https://suzuri.jp/bishimoto-creative-lab/21914989/t-shirt/s/white) |
 | 49 | 見なかったことにして | minakatta-koto-ni-shite.png |  |
 
 No. はホームページの作品一覧の番号です。
