@@ -32,6 +32,6 @@ SUZURIの「ジャケ写シリーズ」に登録した曲の画像を、元の�
 | 46 | Lost in Translation 〜ズレゆく対話〜 | lost-in-translation.png | [21837717](https://suzuri.jp/bishimoto-creative-lab/21837717/t-shirt/s/white) |
 | 47 | Piece Parade | piece-parade.png | [21914982](https://suzuri.jp/bishimoto-creative-lab/21914982/t-shirt/s/white) |
 | 48 | Allacciando le stringhe | allacciando-le-stringhe.png | [21914989](https://suzuri.jp/bishimoto-creative-lab/21914989/t-shirt/s/white) |
-| 49 | 見なかったことにして | minakatta-koto-ni-shite.png |  |
+| 49 | 見なかったことにして | minakatta-koto-ni-shite.png | [21914990](https://suzuri.jp/bishimoto-creative-lab/21914990/t-shirt/s/white) |
 
 No. はホームページの作品一覧の番号です。
