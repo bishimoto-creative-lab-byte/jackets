@@ -34,6 +34,6 @@ SUZURIの「ジャケ写シリーズ」に登録した曲の画像を、元の�
 | 48 | Allacciando le stringhe | allacciando-le-stringhe.png | [21914989](https://suzuri.jp/bishimoto-creative-lab/21914989/t-shirt/s/white) |
 | 49 | 見なかったことにして | minakatta-koto-ni-shite.png | [21914990](https://suzuri.jp/bishimoto-creative-lab/21914990/t-shirt/s/white) |
 | 51 | Migratory | migratory.png | [21983526](https://suzuri.jp/bishimoto-creative-lab/21983526/t-shirt/s/white) |
-| 52 | シームレスループ | seamless-loop.png |  |
+| 52 | シームレスループ | seamless-loop.png | [22046642](https://suzuri.jp/bishimoto-creative-lab/22046642/t-shirt/s/white) |
 
 No. はホームページの作品一覧の番号です。
